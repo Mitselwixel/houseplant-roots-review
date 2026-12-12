@@ -1,3 +1,5 @@
+"""Entry: a houseplant reviews its misting-only care from the roots up."""
+
 import os
 
 ENTRY = (
